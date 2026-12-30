@@ -1,13 +1,15 @@
-# .github
+# Padrões do GitHub da Tech Fernandes
 
-Arquivos padrão da organização [Tech Fernandes](https://github.com/TechFernandesLTDA) no GitHub.
+Este repositório guarda a página pública da organização e os arquivos que valem para os repositórios que não têm os seus.
 
-| Arquivo | Para que serve |
-|---|---|
-| `profile/README.md` | Página pública da organização |
-| `CONTRIBUTING.md` | Como contribuir |
-| `CODE_OF_CONDUCT.md` | Código de conduta |
-| `SECURITY.md` | Como avisar de uma falha de segurança |
-| `ISSUE_TEMPLATE/`, `PULL_REQUEST_TEMPLATE.md` | Modelos de issue e de pull request |
+| Arquivo | Para quê |
+| --- | --- |
+| [`profile/README.md`](profile/README.md) | página em [github.com/TechFernandesLTDA](https://github.com/TechFernandesLTDA) |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | como contribuir e o padrão de um repositório |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | código de conduta |
+| [`SECURITY.md`](SECURITY.md) | como avisar sobre uma falha de segurança |
+| [`SUPPORT.md`](SUPPORT.md) | onde pedir ajuda |
+| [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE) | modelos de issue |
+| [`PULL_REQUEST_TEMPLATE.md`](PULL_REQUEST_TEMPLATE.md) | modelo de Pull Request |
 
-A marca (cores, fontes e peças) segue o guia oficial da empresa.
+Tudo aqui é público: nada interno entra neste repositório.

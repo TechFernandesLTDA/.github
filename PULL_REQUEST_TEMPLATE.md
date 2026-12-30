@@ -1,22 +1,17 @@
-## Descrição
+## O que muda
 
-Resumo claro do que este Pull Request resolve ou implementa.
+## Como foi testado
 
-## Tipo de Mudança
+## O que não foi testado
 
-- [ ] Bug fix (correção de erro)
-- [ ] Nova funcionalidade (feat)
-- [ ] Alteração na documentação (docs)
-- [ ] Refatoração (refactor)
-- [ ] Breaking change (alteração que quebra compatibilidade)
+## Risco
 
-## Checklist
+<!-- baixo, médio ou alto, e por quê -->
 
-- [ ] Código segue os padrões de estilo do projeto
-- [ ] Realizei uma auto-revisão do meu próprio código
-- [ ] Comentei trechos complexos de entender
-- [ ] Documentação foi atualizada (se necessário)
-- [ ] Testes foram adicionados/alterados (se necessário)
-- [ ] Todos os testes passaram localmente
+## Como reverter
 
-## Screenshots (se aplicável)
+---
+
+- [ ] Li a mudança inteira
+- [ ] Sem senhas, chaves, tokens nem dados pessoais
+- [ ] Documentação atualizada, se precisava
