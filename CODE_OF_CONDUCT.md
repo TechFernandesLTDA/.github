@@ -16,6 +16,6 @@ Exemplos de comportamento que contribuem para criar um ambiente positivo incluem
 
 ## Aplicação
 
-Instâncias de comportamento abusivo, assediador ou inaceitável podem ser relatadas entrando em contato com a equipe do projeto em <renan.fernandes@outlook.com>. Todas as reclamações serão analisadas e investigadas e resultarão em uma resposta considerada necessária e apropriada às circunstâncias.
+Instâncias de comportamento abusivo, assediador ou inaceitável podem ser relatadas entrando em contato com a equipe do projeto em <contato@techfernandes.com.br>. Todas as reclamações serão analisadas e investigadas e resultarão em uma resposta considerada necessária e apropriada às circunstâncias.
 
 Adaptado do [Contributor Covenant](https://www.contributor-covenant.org), versão 1.4

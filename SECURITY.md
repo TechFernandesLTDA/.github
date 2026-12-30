@@ -8,6 +8,6 @@ Apenas a versão estável mais recente (latest release) de nossos projetos receb
 
 Não reporte problemas de segurança através de Issues públicas.
 
-Se você descobriu uma vulnerabilidade de segurança, por favor envie um e-mail para **<renan.fernandes@outlook.com>**.
+Se você descobriu uma vulnerabilidade de segurança, por favor envie um e-mail para **<contato@techfernandes.com.br>**.
 
-Você receberá uma resposta em até 48 horas.
+Vamos confirmar o recebimento e acompanhar a correção com você.
