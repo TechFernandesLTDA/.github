@@ -1,38 +1,13 @@
 # .github
 
-Repositório especial da organização Tech Fernandes LTDA.
+Arquivos padrão da organização [Tech Fernandes](https://github.com/TechFernandesLTDA) no GitHub.
 
-## Propósito
+| Arquivo | Para que serve |
+|---|---|
+| `profile/README.md` | Página pública da organização |
+| `CONTRIBUTING.md` | Como contribuir |
+| `CODE_OF_CONDUCT.md` | Código de conduta |
+| `SECURITY.md` | Como avisar de uma falha de segurança |
+| `ISSUE_TEMPLATE/`, `PULL_REQUEST_TEMPLATE.md` | Modelos de issue e de pull request |
 
-Este repositório define a identidade, padrões e cultura técnica da empresa no GitHub.
-
-## Estrutura
-
-```
-.github/
-├── profile/
-│   └── README.md          # README público da organização
-├── .gitignore
-└── README.md              # Este arquivo
-```
-
-## Conteúdo
-
-- **profile/README.md** - Apresentação pública da organização exibida no perfil do GitHub
-- Padrões e templates corporativos (futuro)
-- Workflows compartilhados (futuro)
-- Configurações de comunidade (futuro)
-
-## Manutenção
-
-Este repositório é mantido pela equipe de engenharia da Tech Fernandes LTDA.
-
-**Responsável:** @renanlocatizfernandes  
-**Última atualização:** 2025-12-22
-
-## Histórico
-
-- **v0.1.0** (2025-12-22) - Inicialização da organização
-  - Criação do repositório .github
-  - Definição de identidade corporativa
-  - Estabelecimento de padrões iniciais
+A marca (cores, fontes e peças) segue o guia oficial da empresa.
